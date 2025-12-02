@@ -1,0 +1,62 @@
+2025-11-21 12:36:02 | Deleted selected alerts count=1, failed=0
+2025-11-21 12:55:35 | Failed to resolve alert id=0
+2025-11-21 13:13:09 | Deleted selected alerts count=2, failed=0
+2025-11-21 13:13:19 | Deleted selected alerts count=2, failed=0
+2025-11-21 13:15:45 | Deleted selected alerts count=2, failed=0
+2025-11-21 13:23:49 | Deleted selected alerts count=2, failed=0
+2025-11-21 13:29:56 | Deleted selected alerts count=2, failed=0
+2025-11-21 13:32:15 | Resolve scan failed err=SQLSTATE[42S22]: Column not found: 1054 Unknown column 'a.is_deleted' in 'where clause'
+2025-11-21 13:40:18 | Resolve scan failed err=SQLSTATE[42S22]: Column not found: 1054 Unknown column 'a.is_deleted' in 'where clause'
+2025-11-21 13:40:21 | Resolve scan failed err=SQLSTATE[42S22]: Column not found: 1054 Unknown column 'a.is_deleted' in 'where clause'
+2025-11-21 13:40:21 | Resolve scan failed err=SQLSTATE[42S22]: Column not found: 1054 Unknown column 'a.is_deleted' in 'where clause'
+2025-11-22 14:32:34 | Failed to resolve alert id=0
+2025-11-23 02:10:11 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:10:12 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:11:03 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:11:06 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:11:06 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:11:06 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:11:08 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:11:52 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:11:57 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:11:57 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:12:06 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:15:56 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:15:57 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:15:57 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:15:57 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:15:57 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:15:58 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:15:58 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:15:58 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:15:58 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:19:39 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:19:40 | Resolved 1 alert(s) - item not in active alerts inv=295 var=base
+2025-11-23 02:29:41 | Deleted selected alerts count=22, failed=0
+2025-11-23 02:30:30 | Resolved 1 alert(s) - item not in active alerts inv=295 var=Diameter:12mm|Length:1m
+2025-11-23 02:45:25 | Resolved 1 alert(s) - item not in active alerts inv=295 var=Diameter:10mm|Length:1m
+2025-11-23 03:00:48 | Resolved 1 alert(s) - item not in active alerts inv=295 var=Diameter:10mm|Length:1m
+2025-11-23 04:43:55 | Resolved 1 alert(s) - item not in active alerts inv=291 var=base
+2025-11-23 04:43:55 | Resolved 1 alert(s) - item not in active alerts inv=290 var=base
+2025-11-23 04:43:55 | Resolved 1 alert(s) - item not in active alerts inv=289 var=base
+2025-11-23 04:44:56 | Resolved 1 alert(s) - item not in active alerts inv=291 var=base
+2025-11-23 04:44:56 | Resolved 1 alert(s) - item not in active alerts inv=289 var=base
+2025-11-23 04:44:56 | Resolved 1 alert(s) - item not in active alerts inv=290 var=base
+2025-11-23 04:45:28 | Deleted selected alerts count=6, failed=0
+2025-11-23 04:55:08 | Resolved 1 alert(s) - item not in active alerts inv=292 var=Material:Metal|Size:Large
+2025-11-23 08:06:51 | Resolved 1 alert(s) - item not in active alerts inv=293 var=Brand:Generic|Size:Small|Type:Standard
+2025-11-23 11:07:33 | Resolved 1 alert(s) - item not in active alerts inv=293 var=Brand:Generic|Size:Small|Type:Standard
+2025-11-24 03:21:20 | Resolved alert id=64
+2025-11-24 03:21:33 | Deleted selected alerts count=1, failed=0
+2025-11-24 14:19:04 | Resolved 1 alert(s) - item not in active alerts inv=298 var=Brand:Generic|Size:Large|Type:Standard
+2025-11-24 15:22:44 | Resolved 2 alert(s) - item not in active alerts inv=299 var=Quantity:20|Size:Medium
+2025-11-24 15:22:44 | Resolved 2 alert(s) - item not in active alerts inv=299 var=Quantity:10|Size:Medium
+2025-11-26 11:19:29 | Resolved 1 alert(s) - item not in active alerts inv=302 var=Brand:Generic|Size:Small|Type:Standard
+2025-11-26 12:53:57 | Resolved 1 alert(s) - item not in active alerts inv=302 var=Brand:Generic|Size:Small|Type:Standard
+2025-11-26 13:06:04 | Resolved 1 alert(s) - item not in active alerts inv=302 var=Brand:Generic|Size:Small|Type:Standard
+2025-11-26 13:20:02 | Resolved 1 alert(s) - item not in active alerts inv=302 var=Brand:Generic|Size:Small|Type:Standard
+2025-11-26 13:24:26 | Resolved 1 alert(s) - item not in active alerts inv=302 var=Brand:Generic|Size:Small|Type:Standard
+2025-11-27 11:51:30 | Resolved 1 alert(s) - item not in active alerts inv=864 var=Diameter:1mm|Length:10ft|Length/Size:2m
+2025-11-27 11:54:02 | Resolved 1 alert(s) - item not in active alerts inv=863 var=Diameter:1 inch|Length:1.5inch|Length/Size:1mm
+2025-11-28 11:59:26 | Resolved 1 alert(s) - item not in active alerts inv=868 var=Diameter:3mm|Length:16ft|Length/Size:3m
+2025-11-28 15:34:11 | Resolved 1 alert(s) - item not in active alerts inv=867 var=Diameter:3 inch|Length:14ft|Length/Size:3mm
